@@ -59,6 +59,20 @@ If you already have assembled contigs and want to skip the built-in `hifiasm` as
    - `stats/`: Assembly statistics and depth information.
    - `variants/`: Annotated VCF files.
 
+## Read support metrics
+
+   - Total_Positions – number of reference positions examined
+   - Total_Reads_by_Positions – sum of per-position coverage
+   - Average_Coverage – mean coverage across the region
+   - Mismatched_Positions – count of positions with >20% mismatches
+   - Matched_Positions – count of positions with >80% matches
+   - Position_Mismatches – colon separated mismatches at each position
+   - Position_Matches – colon separated matches at each position
+   - Percent_Accuracy – (Matched_Positions / Total_Positions) * 100
+   - Positions_With_At_Least_10x_Coverage – number of positions with coverage ≥10
+   - Fully_Spanning_Reads – reads that span the entire region
+   - Fully_Spanning_Reads_100%_Match – fully spanning reads with a perfect match
+
 ## Watson Lab Human Reference
 
 If you need a reliable human reference FASTA for downstream analysis or mapping outside of the core WASP allele annotation:
